@@ -4,7 +4,7 @@ Generate Apache .htaccess files - no upload, no server.
 
 Or visit the live version: https://tekideki.github.io/htaccess-generator/
 
-Source: https://github.com/TekiDeki/Htaccess-Generator
+Source: https://github.com/TekiDeki/htaccess-generator
 
 ## Features
 
